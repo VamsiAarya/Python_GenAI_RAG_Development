@@ -1,0 +1,68 @@
+> Everything is object in python
+> Object has Identity, Type and Value
+
+Mutable : something which can be changed
+Immutable : which cannot be changed
+
+Identity is what defines whether an Object is Mutable or Immutable
+
+> Objects should be differentiated as Mutable or Immutable based on Identity not by Value
+
+Rule : Immutability applies to the containers not the contents
+
+Notes: 
+    Variables don’t store values.
+    They store references to objects.
+
+    Mutability is a property of the object, not the variable.
+
+Immutable Example:
+┌────────────────────────────┐
+│        VARIABLES           │   ← names (references)
+└────────────────────────────┘
+            │
+            ▼
+┌────────────────────────────┐
+│          OBJECTS           │   ← actual data + type + id
+└────────────────────────────┘
+
+x = 10
+
+x ─────► [ int object | value=10 | id=0xAAA ]
+
+x =y
+x ──┐
+    ├──► [ int object | value=10 | id=0xAAA ]
+y ──┘
+
+x = x+1
+
+Before:
+x ──┐
+    ├──► [10 | id=0xAAA]
+y ──┘
+
+After:
+x ─────► [11 | id=0xBBB]
+y ─────► [10 | id=0xAAA]
+
+Object 10 was never modified
+This is why int is immutable.
+
+Mutable Example:
+
+lst = [1,2,3]
+lst ─────► [ list | id=0x111 ]
+               │
+               ▼
+            [1, 2, 3, 4]
+
+lst.append(4)
+
+lst ─────► [ list | id=0x111 ]
+               │
+               ▼
+            [1, 2, 3, 4]
+
+same object, same Identity, but value has changed. 
+

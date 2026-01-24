@@ -1,0 +1,42 @@
+ A virtual environment (venv) is an isolated Python setup for a project.
+
+It has its own:
+Python interpreter
+Installed libraries (packages)
+Package versions
+
+> So each project can have its own dependencies, without affecting other projects or your system Python.
+
+Python’s problem (without venv)
+By default, Python installs packages globally.
+
+Imagine:
+Project A needs requests==2.25
+Project B needs requests==2.31
+❌ You cannot safely install both globally.
+
+This causes:
+Version conflicts
+Random runtime errors
+“Works on my machine” issues
+
+Python:
+    No compile step like Java
+    Imports are resolved when code runs
+    Python searches paths in this order:
+    Project directory
+    Virtualenv site-packages
+    Global site-packages
+So the environment = runtime dependency graph
+
+Without virtual environments, Python can have only one global version of a package.
+If two projects need different versions, installing one breaks the other — causing version conflicts.
+
+Command to create: python -m venv .venv
+command to activate : .venv\Scripts\activate
+
+Activation doesn’t start Python — it redirects the shell.
+
+
+
+
