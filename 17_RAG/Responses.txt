@@ -1,0 +1,52 @@
+(.venv) PS P:\Studies\dev&testing\2026 Python RAG\Python_GenAI_RAG_Development\17_RAG> python .\02_retrieval_phase.py
+ASk your query: can you describe the authors's work experience in brief & his skillset ?
+======================================================================================================================================================
+The author, Vamsi Krishna Hanumalasetty, has work experience as a Software Development Engineer in Test (SDET) at Wipro, primarily working on projects for CITI Bank from February 2022 onwards. 
+
+**Work Experience Summary:**
+1. **Current Role (Jul'23 - Ongoing):**
+   - Developed automated test scripts for GUI testing using Selenium WebDriver.
+   - Conducted Data Consistency Testing, validating data integrity across multiple data formats.
+
+2. **Previous Role (Aug'22 - May'23):**
+   - Designed and implemented a modular testing framework using Cucumber, Maven, and TableSaw.
+   - Automated test cases focusing on data quality and anomaly identification.
+
+3. **Earlier Role (Feb'22 - Jun'22):**
+   - Created automated tests with Selenium, Cucumber, TestNG, and Rest Assured.
+   - Achieved significant code coverage and reduced manual testing efforts.
+
+**Skillset Summary:**
+- **Programming Languages:** Core Java, SQL
+- **Automation Testing Tools:** Selenium, TestNG, BDD Cucumber, Rest Assured, JDBC
+- **Build & CI/CD Tools:** Maven, Jenkins
+- **IDE:** IntelliJ IDEA, Eclipse
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Version Control System:** GIT / Bitbucket
+
+For more detailed information, you can refer to Page 1 and Page 2 of the PDF document.
+======================================================================================================================================================
+(.venv) PS P:\Studies\dev&testing\2026 Python RAG\Python_GenAI_RAG_Development\17_RAG> python .\02_retrieval_phase.py
+ASk your query: Which technologies were used by the author to perform the data consistency testing across multiple data source systems ?
+======================================================================================================================================================
+The author used Java and TableSaw to perform data consistency testing across multiple data source systems. This is mentioned in the context of leveraging these technologies to detect data inconsistencies across databases.
+
+For more insights, you can refer to Page 1 of the document.
+======================================================================================================================================================
+(.venv) PS P:\Studies\dev&testing\2026 Python RAG\Python_GenAI_RAG_Development\17_RAG> python .\02_retrieval_phase.py
+ASk your query: can you provide details about the education background ?
+======================================================================================================================================================
+The education background details are as follows:
+
+- **Degree:** Bachelors of Technology
+- **Institution:** SASTRA Deemed to be University, Tanjore
+- **Duration:** 2016-2020
+- **CGPA:** 8.12
+
+You can find this information on **Page Number: 2** of the document.
+======================================================================================================================================================
+(.venv) PS P:\Studies\dev&testing\2026 Python RAG\Python_GenAI_RAG_Development\17_RAG> python .\02_retrieval_phase.py
+ASk your query: did the author work in Deloitte company in any role ?
+======================================================================================================================================================
+Based on the provided context, there is no mention of the author working at Deloitte in any role. The experience detailed includes positions at Wipro, specifically for clients like CITI Bank and Arizona Public Services. If you need more information about the author's experience, please check page 1 and page 2.
+======================================================================================================================================================
